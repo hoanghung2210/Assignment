@@ -68,7 +68,7 @@ h = Elevator(1, 10)
 h.go_to_floor(5)
 h.go_to_floor(1)
 building = Building(1, 15, 3)
-building.run_elevator(1, 😎
+building.run_elevator(1, 8)
 building.run_elevator(2, 14)
 building.fire_alarm()
 cars = []
